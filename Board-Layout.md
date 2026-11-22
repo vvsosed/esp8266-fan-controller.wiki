@@ -1,4 +1,4 @@
-*Generated from `docs/board/board.html` by `docs/board/wiki.py`: edit `data.py` in the repository, not this page. The HTML version in the repository also hides and shows wires per net.*
+*Generated from `docs/board/board.html` by `docs/board/wiki.py`: edit `data.py` in the repository, not this page. The [interactive version](https://vvsosed.github.io/esp8266-fan-controller/board/board.html) hides and shows the wires and chains per net, or one wire at a time.*
 
 *diymore 5 × 7 cm ESP-12 prototype board · ESP8266 fan controller*
 
